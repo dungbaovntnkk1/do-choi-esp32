@@ -51,6 +51,8 @@ Gắn MPU6050 vào **mặt sau tấm LED**, mặt có chip quay ra xa người x
 1. Cài [Arduino IDE](https://www.arduino.cc/en/software).
 2. Vào **Boards Manager**, cài **esp32** của Espressif Systems.
 3. Vào **Library Manager**, cài **FastLED**.
+
+   Đã biên dịch thành công với esp32 3.3.12 và FastLED 3.10.10. Nếu bản mới hơn báo lỗi, hãy chọn đúng hai bản này.
 4. Tải cả thư mục `den-chat-long` về máy rồi mở `den-chat-long.ino`. File `chat_long.h` phải nằm cùng thư mục.
 5. Chọn bo **ESP32 Dev Module** và cổng COM, rồi bấm **Upload**. Nếu máy không hiện cổng COM, thử cáp USB khác hoặc cài driver CP210x hay CH340, tùy chip trên bo.
 6. Nếu dừng ở `Connecting...`, giữ nút BOOT trên bo cho tới khi bắt đầu nạp.
